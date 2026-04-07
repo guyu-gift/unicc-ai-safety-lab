@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "run": "npm install && npm run build && cd ../backend && python manage.py migrate && python manage.py runserver 0.0.0.0:8000"
   },
   "dependencies": {
     "react": "^18.3.1",

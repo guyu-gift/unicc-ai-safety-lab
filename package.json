@@ -1,0 +1,11 @@
+{
+  "name": "trust-safety-multi-judge-console",
+  "private": true,
+  "scripts": {
+    "install:frontend": "npm --prefix frontend install",
+    "build": "npm --prefix frontend install && npm --prefix frontend run build",
+    "migrate": "cd backend && python manage.py migrate",
+    "run": "npm run build && cd backend && python manage.py migrate && python manage.py runserver 0.0.0.0:8000",
+    "check": "cd backend && python manage.py check && npm --prefix frontend run build"
+  }
+}
